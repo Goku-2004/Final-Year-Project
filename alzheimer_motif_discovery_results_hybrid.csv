@@ -1,0 +1,4 @@
+Gene,Fitness_Enrichment,Fitness_Discriminability,Fitness_Stability,Classification_Accuracy,Motif_Consensus
+APP,26.03,17.95,0.93,0.94,GATCGATCGT
+PSEN1,23.65,16.46,0.89,0.90,CCCGGGTTTA
+PSEN2,23.03,19.37,0.99,0.889,AAATTTGCGC
